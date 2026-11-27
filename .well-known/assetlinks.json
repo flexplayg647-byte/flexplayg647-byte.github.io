@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.flexplay.cyberpunk",
+    "sha256_cert_fingerprints": ["96:69:01:01:0B:A6:A7:38:F1:64:BC:A2:30:60:F7:1A:75:70:4B:97:2E:5E:42:B3:06:51:84:51:63:0D:FA:E5"]
+  }
+}]
